@@ -7,3 +7,10 @@ These are the actions done when a new release has to be created.
 
 #### 2. Update website
 * Update the downloads.php on the website ssh://user_id@git.eclipse.org:29418/www.eclipse.org/windowbuilder.git
+
+#### 3. Update the project website
+* Update release documentation https://projects.eclipse.org/projects/tools.windowbuilder
+* Add a new release
+
+
+
