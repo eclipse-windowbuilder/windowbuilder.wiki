@@ -1,4 +1,4 @@
-# Component parameters
+# Component Parameters
 
 ## dontCacheDescription
 ```xml
