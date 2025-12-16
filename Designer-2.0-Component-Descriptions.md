@@ -1,4 +1,4 @@
-# Component description: *.wbp-component.xml
+# Component Description: *.wbp-component.xml
 
 ## \<component\>
 ```xml
